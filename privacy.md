@@ -1,1 +1,1 @@
-No data is transmitted on behalf of the plugin.
+No data is transmitted on by this plugin, everything is local.
